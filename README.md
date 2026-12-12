@@ -2,13 +2,11 @@
 
 **BCA graduate building machine learning projects and Python backends.** I use scikit-learn to train and evaluate models, FastAPI to build APIs, and PostgreSQL and Docker for application development.
 
-## Featured projects
+## Featured project
 
-| Project | What I built |
-| --- | --- |
-| AI Resume Analyzer · [Backend](https://github.com/ajmalyaseen/Resume-Analyzer-Backend) · [Frontend](https://github.com/ajmalyaseen/Resume-Analyzer-FrontEnd) | A resume analysis app with a FastAPI backend, Llama for analysis, Tavily for web search, and a Next.js frontend. |
-| [SMS Spam Detection](https://github.com/ajmalyaseen/sms-spam-detection-using-Naive-Bayes) | A TF-IDF and Multinomial Naive Bayes pipeline. Tuning increased spam recall from 61.8% to 88.5% on the test set. |
-| [Expense Tracker API](https://github.com/ajmalyaseen/Expense-Tracker-API) | A backend API for tracking expenses. |
+### [Used Car Price Predictor](https://github.com/ajmalyaseen/car-price-prediction)
+
+A Dockerized app that estimates used-car prices in India with a tuned XGBoost model. It uses a Streamlit frontend, a FastAPI backend, and PostgreSQL to store prediction history. The model achieved an R² of 0.883 on a held-out test set.
 
 ## What I'm working on
 

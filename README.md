@@ -2,7 +2,7 @@
 
 **BCA graduate building machine learning projects and Python backends.** I use scikit-learn to train and evaluate models, FastAPI to build APIs, and PostgreSQL and Docker for application development.
 
-## Featured project
+## Featured projects
 
 ### [Used Car Price Predictor](https://github.com/ajmalyaseen/car-price-prediction)
 
